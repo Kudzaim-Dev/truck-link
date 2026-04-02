@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Toyota Vitz</title>
+  <desc id="desc">Fallback image for Toyota Vitz.</desc>
+  <rect width="1200" height="700" fill="#fff4e8"/>
+  <rect y="520" width="1200" height="180" fill="#8b7a68"/>
+  <rect x="300" y="360" width="580" height="120" rx="60" fill="#ef7d2d"/>
+  <rect x="470" y="300" width="220" height="90" rx="36" fill="#ffa159"/>
+  <circle cx="430" cy="510" r="52" fill="#1d252b"/><circle cx="430" cy="510" r="22" fill="#d8e0e5"/>
+  <circle cx="780" cy="510" r="52" fill="#1d252b"/><circle cx="780" cy="510" r="22" fill="#d8e0e5"/>
+  <text x="600" y="120" font-family="Arial,sans-serif" font-size="56" text-anchor="middle" fill="#7a4115">Toyota Vitz</text>
+</svg>

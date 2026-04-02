@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Professional vehicle and truck booking platform in Zambia. Compare options, contact owners, and confirm bookings in ZMW." />
+  <title>TruckLink Zambia | Professional Vehicle Booking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Manrope:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-mark" aria-hidden="true">TL</div>
+      <p class="preloader-brand">TruckLink Zambia</p>
+      <div class="preloader-bar">
+        <span class="preloader-fill"></span>
+      </div>
+      <p id="preloaderPercent" class="preloader-percent">0%</p>
+      <p class="preloader-text">Preparing your booking dashboard...</p>
+    </div>
+  </div>
+  <div id="pageTransition" class="page-transition" aria-hidden="true"></div>
+  <div class="bg-orb orb-one"></div>
+  <div class="bg-orb orb-two"></div>
+  <header class="hero">
+    <nav class="top-nav reveal" data-reveal="up">
+      <div class="brand">TruckLink Zambia</div>
+      <div class="nav-actions">
+        <button type="button" class="nav-link nav-btn" data-scroll-target="#showroom">Showroom</button>
+        <button type="button" class="nav-link nav-btn" data-scroll-target="#register">Register</button>
+        <button type="button" class="nav-cta nav-btn" data-scroll-target="#booking">Book Now</button>
+      </div>
+    </nav>
+
+    <section class="hero-content reveal" data-reveal="up">
+      <p class="eyebrow">Trusted Transport Marketplace</p>
+      <h1>Book Trucks and Vehicles Online in Zambian Kwacha (ZMW)</h1>
+      <p class="lead">
+        Move cargo or passengers across Lusaka, Ndola, Kitwe and beyond. Compare
+        options, contact vehicle owners directly, and confirm bookings with confidence.
+      </p>
+      <div class="hero-cta-wrap">
+        <button type="button" class="primary-btn nav-btn" data-scroll-target="#booking">Start Booking</button>
+        <button type="button" class="secondary-btn hero-secondary-btn nav-btn" data-scroll-target="#showroom">Browse Showroom</button>
+        <button type="button" class="secondary-btn nav-btn" data-scroll-target="#register">Register Your Car</button>
+      </div>
+      <ul class="trust-list">
+        <li>Verified Owners</li>
+        <li>Direct Owner Contact</li>
+        <li>Transparent ZMW Pricing</li>
+      </ul>
+      <div class="hero-stats">
+        <article>
+          <p class="stat-value">24/7</p>
+          <p class="stat-label">Booking Access</p>
+        </article>
+        <article>
+          <p class="stat-value">3+</p>
+          <p class="stat-label">Truck Categories</p>
+        </article>
+        <article>
+          <p class="stat-value">100%</p>
+          <p class="stat-label">ZMW Pricing</p>
+        </article>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="showroom reveal" id="showroom" data-reveal="up">
+      <div class="section-head">
+        <h2>Vehicle Showroom</h2>
+        <p>Browse real vehicle photos before you book.</p>
+      </div>
+
+      <div class="showroom-filters">
+        <button class="filter-btn active" type="button" data-filter="all">All Vehicles</button>
+        <button class="filter-btn" type="button" data-filter="light">Light Duty</button>
+        <button class="filter-btn" type="button" data-filter="medium">Medium Duty</button>
+        <button class="filter-btn" type="button" data-filter="heavy">Heavy Duty</button>
+        <button class="filter-btn" type="button" data-filter="car">Cars</button>
+      </div>
+
+      <div class="showroom-grid">
+        <article class="showroom-card reveal" data-reveal="up" data-type="light">
+          <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1200&q=80" alt="Light duty delivery truck" loading="lazy" onerror="this.onerror=null;this.src='assets/images/truck-light.svg';" />
+          <div class="showroom-meta">
+            <h3>Canter 3 Ton</h3>
+            <p>Urban cargo and furniture deliveries.</p>
+            <div class="card-actions">
+              <button class="view-btn" type="button">View Truck</button>
+              <button class="select-btn" type="button" data-vehicle="3 Ton Truck">Choose</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="showroom-card reveal" data-reveal="up" data-type="medium">
+          <img src="https://images.unsplash.com/photo-1592838064575-70ed626d3a0e?auto=format&fit=crop&w=1200&q=80" alt="Medium duty cargo truck" loading="lazy" onerror="this.onerror=null;this.src='assets/images/truck-medium.svg';" />
+          <div class="showroom-meta">
+            <h3>Box Truck 8 Ton</h3>
+            <p>Wholesale and regional distribution.</p>
+            <div class="card-actions">
+              <button class="view-btn" type="button">View Truck</button>
+              <button class="select-btn" type="button" data-vehicle="8 Ton Truck">Choose</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="showroom-card reveal" data-reveal="up" data-type="heavy">
+          <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=1200&q=80" alt="Heavy trailer truck on highway" loading="lazy" onerror="this.onerror=null;this.src='assets/images/truck-heavy.svg';" />
+          <div class="showroom-meta">
+            <h3>Trailer 15 Ton</h3>
+            <p>Long distance, high-volume transport.</p>
+            <div class="card-actions">
+              <button class="view-btn" type="button">View Truck</button>
+              <button class="select-btn" type="button" data-vehicle="15 Ton Trailer">Choose</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="showroom-card reveal" data-reveal="up" data-type="medium">
+          <img src="https://images.unsplash.com/photo-1494412651409-8963ce7935a7?auto=format&fit=crop&w=1200&q=80" alt="Medium truck parked in loading bay" loading="lazy" onerror="this.onerror=null;this.src='assets/images/truck-medium.svg';" />
+          <div class="showroom-meta">
+            <h3>Flatbed 10 Ton</h3>
+            <p>Construction and machinery haulage.</p>
+            <div class="card-actions">
+              <button class="view-btn" type="button">View Truck</button>
+              <button class="select-btn" type="button" data-vehicle="8 Ton Truck">Choose</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="showroom-card reveal" data-reveal="up" data-type="heavy">
+          <img src="https://images.unsplash.com/photo-1623068991023-8f66363e0f88?auto=format&fit=crop&w=1200&q=80" alt="Heavy-duty container truck" loading="lazy" onerror="this.onerror=null;this.src='assets/images/truck-heavy.svg';" />
+          <div class="showroom-meta">
+            <h3>Container Hauler</h3>
+            <p>Port and intercity container movement.</p>
+            <div class="card-actions">
+              <button class="view-btn" type="button">View Truck</button>
+              <button class="select-btn" type="button" data-vehicle="15 Ton Trailer">Choose</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="showroom-card reveal" data-reveal="up" data-type="light">
+          <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80" alt="Small truck for local deliveries" loading="lazy" onerror="this.onerror=null;this.src='assets/images/truck-light.svg';" />
+          <div class="showroom-meta">
+            <h3>Mini Truck 2.5 Ton</h3>
+            <p>Quick local and SME deliveries.</p>
+            <div class="card-actions">
+              <button class="view-btn" type="button">View Truck</button>
+              <button class="select-btn" type="button" data-vehicle="3 Ton Truck">Choose</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="showroom-card reveal" data-reveal="up" data-type="car">
+          <img src="https://source.unsplash.com/1200x800/?toyota,allion,sedan" alt="Toyota Allion sedan" loading="lazy" onerror="this.onerror=null;this.src='assets/images/car-allion.svg';" />
+          <div class="showroom-meta">
+            <h3>Toyota Allion</h3>
+            <p>Comfortable sedan for city and intercity rides.</p>
+            <div class="card-actions">
+              <button class="view-btn" type="button">View Car</button>
+              <button class="select-btn" type="button" data-vehicle="Toyota Allion">Choose</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="showroom-card reveal" data-reveal="up" data-type="car">
+          <img src="https://source.unsplash.com/1200x800/?toyota,vitz,hatchback" alt="Toyota Vitz hatchback" loading="lazy" onerror="this.onerror=null;this.src='assets/images/car-vitz.svg';" />
+          <div class="showroom-meta">
+            <h3>Toyota Vitz</h3>
+            <p>Fuel-efficient compact hatchback.</p>
+            <div class="card-actions">
+              <button class="view-btn" type="button">View Car</button>
+              <button class="select-btn" type="button" data-vehicle="Toyota Vitz">Choose</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="showroom-card reveal" data-reveal="up" data-type="car">
+          <img src="https://source.unsplash.com/1200x800/?toyota,hilux,pickup" alt="Toyota Hilux pickup" loading="lazy" onerror="this.onerror=null;this.src='assets/images/car-hilux.svg';" />
+          <div class="showroom-meta">
+            <h3>Toyota Hilux</h3>
+            <p>Strong pickup for mixed cargo and rough roads.</p>
+            <div class="card-actions">
+              <button class="view-btn" type="button">View Car</button>
+              <button class="select-btn" type="button" data-vehicle="Toyota Hilux">Choose</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="showroom-card reveal" data-reveal="up" data-type="car">
+          <img src="https://source.unsplash.com/1200x800/?porsche,suv" alt="Porsche vehicle" loading="lazy" onerror="this.onerror=null;this.src='assets/images/car-porsche.svg';" />
+          <div class="showroom-meta">
+            <h3>Porsche</h3>
+            <p>Premium performance and executive travel option.</p>
+            <div class="card-actions">
+              <button class="view-btn" type="button">View Car</button>
+              <button class="select-btn" type="button" data-vehicle="Porsche">Choose</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="showroom-card reveal" data-reveal="up" data-type="car">
+          <img src="https://source.unsplash.com/1200x800/?toyota,landcruiser,4x4" alt="Toyota Land Cruiser 4x4" loading="lazy" onerror="this.onerror=null;this.src='assets/images/car-landcruiser.svg';" />
+          <div class="showroom-meta">
+            <h3>Toyota Land Cruiser</h3>
+            <p>Powerful 4x4 for long distance and tough terrain.</p>
+            <div class="card-actions">
+              <button class="view-btn" type="button">View Car</button>
+              <button class="select-btn" type="button" data-vehicle="Toyota Land Cruiser">Choose</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="fleet reveal" id="fleet" data-reveal="up">
+      <h2>Our Fleet</h2>
+      <div class="fleet-grid">
+        <article class="card reveal" data-reveal="up">
+          <h3>3 Ton Truck</h3>
+          <p>Best for furniture moves and medium cargo.</p>
+          <p class="price">From ZMW 1,200 / trip</p>
+        </article>
+        <article class="card reveal" data-reveal="up">
+          <h3>8 Ton Truck</h3>
+          <p>Ideal for wholesale deliveries and bulk transport.</p>
+          <p class="price">From ZMW 2,800 / trip</p>
+        </article>
+        <article class="card reveal" data-reveal="up">
+          <h3>15 Ton Trailer</h3>
+          <p>Heavy-duty option for long distance and large loads.</p>
+          <p class="price">From ZMW 5,500 / trip</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="register reveal" id="register" data-reveal="up">
+      <div class="section-head">
+        <h2>Register Your Vehicle</h2>
+        <p>Own a car or truck? Join TruckLink and start getting booking requests.</p>
+      </div>
+
+      <form id="registerForm" class="register-form">
+        <label>
+          Full Name
+          <input type="text" name="ownerName" id="ownerName" required />
+        </label>
+
+        <label>
+          Phone Number
+          <input type="tel" name="ownerPhone" id="ownerPhone" placeholder="e.g. +260971234567" required />
+        </label>
+
+        <label>
+          Vehicle Category
+          <select name="ownerVehicleType" id="ownerVehicleType" required>
+            <option value="">Select category</option>
+            <option value="Light Duty">Light Duty</option>
+            <option value="Medium Duty">Medium Duty</option>
+            <option value="Heavy Duty">Heavy Duty</option>
+            <option value="Cars">Cars</option>
+          </select>
+        </label>
+
+        <label>
+          Vehicle Model
+          <input type="text" name="ownerVehicleModel" id="ownerVehicleModel" placeholder="e.g. Toyota Hilux" required />
+        </label>
+
+        <label>
+          Plate Number
+          <input type="text" name="ownerPlate" id="ownerPlate" placeholder="e.g. ABC 1234 ZM" required />
+        </label>
+
+        <label class="register-upload">
+          Car Image (High Quality)
+          <input type="file" name="ownerCarImage" id="ownerCarImage" accept="image/*" required />
+          <small id="uploadHint">Use a clear high-quality photo (JPG/PNG/WebP, max 5MB).</small>
+        </label>
+
+        <div id="uploadPreviewWrap" class="upload-preview-wrap hidden-field" aria-live="polite">
+          <img id="uploadPreviewImage" alt="Selected car preview" />
+        </div>
+
+        <label>
+          Base Location
+          <input type="text" name="ownerLocation" id="ownerLocation" placeholder="e.g. Lusaka" required />
+        </label>
+
+        <label>
+          Suggested Rate (ZMW)
+          <input type="number" name="ownerRate" id="ownerRate" min="1" step="0.01" required />
+        </label>
+
+        <button type="submit" class="primary-btn">Submit Registration</button>
+      </form>
+
+      <section id="registerConfirmation" class="confirmation" aria-live="polite"></section>
+    </section>
+
+    <section class="register reveal" id="remove-vehicle" data-reveal="up">
+      <div class="section-head">
+        <h2>Remove Your Vehicle</h2>
+        <p>Owners can request removal with a reason. This helps us keep listings accurate.</p>
+      </div>
+
+      <form id="removeForm" class="register-form">
+        <label>
+          Owner Phone Number
+          <input type="tel" id="removeOwnerPhone" name="removeOwnerPhone" placeholder="Use same number used in registration" required />
+        </label>
+        <p id="removeLookupHint" class="selection-notice">Enter your phone number to load your vehicles automatically.</p>
+
+        <label>
+          Select Vehicle
+          <select id="removeVehicleName" name="removeVehicleName" required>
+            <option value="">Select your vehicle</option>
+          </select>
+        </label>
+
+        <label>
+          Reason for Removal
+          <textarea id="removeReason" name="removeReason" rows="4" placeholder="Tell us why you want to remove this listing..." required></textarea>
+        </label>
+
+        <button type="submit" class="primary-btn">Submit Removal Request</button>
+      </form>
+
+      <section id="removeConfirmation" class="confirmation" aria-live="polite"></section>
+    </section>
+
+    <section class="booking reveal" id="booking" data-reveal="up">
+      <h2>Book Your Vehicle</h2>
+      <div class="booking-layout">
+      <form id="bookingForm" class="booking-form">
+        <label>
+          Full Name
+          <input type="text" id="fullName" name="fullName" required />
+        </label>
+
+        <label>
+          Phone Number
+          <input type="tel" id="phone" name="phone" placeholder="e.g. +260971234567" required />
+        </label>
+
+        <label>
+          Vehicle Type
+          <select id="vehicleType" name="vehicleType" required>
+            <option value="">Select vehicle</option>
+            <option value="3 Ton Truck">3 Ton Truck</option>
+            <option value="8 Ton Truck">8 Ton Truck</option>
+            <option value="15 Ton Trailer">15 Ton Trailer</option>
+            <option value="Toyota Allion">Toyota Allion</option>
+            <option value="Toyota Vitz">Toyota Vitz</option>
+            <option value="Toyota Hilux">Toyota Hilux</option>
+            <option value="Porsche">Porsche</option>
+            <option value="Toyota Land Cruiser">Toyota Land Cruiser</option>
+          </select>
+        </label>
+        <p id="selectionNotice" class="selection-notice">Choose a vehicle to open the full application form.</p>
+
+        <section id="ownerInteraction" class="owner-panel gated-field hidden-field" aria-live="polite">
+          <h3>Vehicle Owner Contact</h3>
+          <p id="ownerInfoText">Select a vehicle to view owner details.</p>
+          <div class="owner-actions">
+            <a id="ownerWhatsapp" class="secondary-btn disabled-link" href="#" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+            <a id="ownerCall" class="secondary-btn disabled-link" href="#">Call Owner</a>
+          </div>
+        </section>
+
+        <label class="gated-field hidden-field">
+          Pickup Location
+          <input type="text" id="pickup" name="pickup" required />
+        </label>
+
+        <label class="gated-field hidden-field">
+          Drop-off Location
+          <input type="text" id="dropoff" name="dropoff" required />
+        </label>
+
+        <label class="gated-field hidden-field">
+          Booking Date
+          <input type="date" id="bookingDate" name="bookingDate" required />
+        </label>
+
+        <label class="gated-field hidden-field">
+          Amount (ZMW)
+          <input type="number" id="amount" name="amount" min="1" step="0.01" placeholder="Enter amount in kwacha" required />
+        </label>
+
+        <div class="amount-preview gated-field hidden-field" id="amountPreview">Total: ZMW 0.00</div>
+
+        <button type="submit" class="primary-btn gated-field hidden-field">Confirm Booking</button>
+      </form>
+      <aside class="booking-side">
+        <h3>Why Book With TruckLink?</h3>
+        <ul>
+          <li>Owner response via call or WhatsApp</li>
+          <li>Commercial trucks and personal vehicles</li>
+          <li>Simple booking process with local currency</li>
+        </ul>
+      </aside>
+      </div>
+
+      <section id="confirmation" class="confirmation" aria-live="polite"></section>
+    </section>
+  </main>
+
+  <footer>
+    <p>TruckLink Zambia - Smart truck booking for businesses and individuals.</p>
+    <p>&copy; 2026 TruckLink Zambia. All rights reserved.</p>
+  </footer>
+
+  <div id="truckLightbox" class="lightbox" aria-hidden="true">
+    <button id="lightboxClose" class="lightbox-close" type="button" aria-label="Close image view">Close</button>
+    <img id="lightboxImage" src="" alt="Selected truck" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Medium Duty Box Truck</title>
+  <desc id="desc">Illustration of a medium-duty box truck near a warehouse.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff1dc"/>
+      <stop offset="100%" stop-color="#ffe2b8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#bg)"/>
+  <rect y="520" width="1200" height="180" fill="#7b6a57"/>
+  <rect x="130" y="230" width="250" height="290" fill="#d2c2a8"/>
+  <rect x="170" y="270" width="70" height="90" fill="#b09b7c"/>
+  <rect x="270" y="270" width="70" height="90" fill="#b09b7c"/>
+  <rect x="300" y="290" width="430" height="180" rx="18" fill="#f4a300"/>
+  <rect x="300" y="290" width="300" height="180" rx="18" fill="#ffbc34"/>
+  <rect x="680" y="320" width="190" height="150" rx="14" fill="#d18a00"/>
+  <rect x="710" y="350" width="130" height="70" rx="8" fill="#ffe8ba"/>
+  <circle cx="410" cy="510" r="56" fill="#1e262b"/>
+  <circle cx="410" cy="510" r="24" fill="#d6dcdf"/>
+  <circle cx="780" cy="510" r="56" fill="#1e262b"/>
+  <circle cx="780" cy="510" r="24" fill="#d6dcdf"/>
+  <text x="600" y="120" text-anchor="middle" font-size="56" font-family="Arial, sans-serif" fill="#4a3322">Medium Duty Truck</text>
+</svg>

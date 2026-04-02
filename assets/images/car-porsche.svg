@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Porsche</title>
+  <desc id="desc">Fallback image for Porsche.</desc>
+  <rect width="1200" height="700" fill="#f0f0f4"/>
+  <rect y="520" width="1200" height="180" fill="#70707c"/>
+  <rect x="270" y="365" width="640" height="115" rx="52" fill="#1f1f27"/>
+  <rect x="470" y="310" width="250" height="80" rx="35" fill="#343443"/>
+  <circle cx="410" cy="510" r="52" fill="#111318"/><circle cx="410" cy="510" r="22" fill="#d8e0e5"/>
+  <circle cx="790" cy="510" r="52" fill="#111318"/><circle cx="790" cy="510" r="22" fill="#d8e0e5"/>
+  <text x="600" y="120" font-family="Arial,sans-serif" font-size="56" text-anchor="middle" fill="#3d3d4a">Porsche</text>
+</svg>

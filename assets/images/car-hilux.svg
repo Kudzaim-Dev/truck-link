@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Toyota Hilux</title>
+  <desc id="desc">Fallback image for Toyota Hilux.</desc>
+  <rect width="1200" height="700" fill="#ecf7ef"/>
+  <rect y="520" width="1200" height="180" fill="#77866d"/>
+  <rect x="230" y="350" width="420" height="120" rx="28" fill="#2b7a44"/>
+  <rect x="640" y="345" width="280" height="125" rx="24" fill="#236539"/>
+  <rect x="680" y="372" width="170" height="58" rx="8" fill="#c7e6d2"/>
+  <circle cx="360" cy="510" r="58" fill="#1d252b"/><circle cx="360" cy="510" r="24" fill="#d8e0e5"/>
+  <circle cx="810" cy="510" r="58" fill="#1d252b"/><circle cx="810" cy="510" r="24" fill="#d8e0e5"/>
+  <text x="600" y="120" font-family="Arial,sans-serif" font-size="56" text-anchor="middle" fill="#2f583d">Toyota Hilux</text>
+</svg>
