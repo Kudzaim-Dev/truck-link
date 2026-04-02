@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Toyota Allion</title>
+  <desc id="desc">Fallback image for Toyota Allion.</desc>
+  <rect width="1200" height="700" fill="#edf6ff"/>
+  <rect y="520" width="1200" height="180" fill="#7a8a96"/>
+  <rect x="260" y="340" width="640" height="130" rx="50" fill="#1f7ad1"/>
+  <rect x="420" y="280" width="280" height="90" rx="28" fill="#3d95e8"/>
+  <circle cx="400" cy="510" r="56" fill="#1d252b"/><circle cx="400" cy="510" r="24" fill="#d8e0e5"/>
+  <circle cx="790" cy="510" r="56" fill="#1d252b"/><circle cx="790" cy="510" r="24" fill="#d8e0e5"/>
+  <text x="600" y="120" font-family="Arial,sans-serif" font-size="56" text-anchor="middle" fill="#214a72">Toyota Allion</text>
+</svg>
